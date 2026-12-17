@@ -1,0 +1,9 @@
+Feature,Influence
+numeric__Annual_Income,1.3145855689641228
+numeric__Average_Basket_Value,0.9192537794724424
+numeric__Visits_Per_Month,0.612509579426612
+numeric__Online_Share,0.29904424390292716
+numeric__Age,0.19898692304788532
+categorical__Discount_Usage_Medium,0.10461456031810325
+categorical__Discount_Usage_High,0.1040217945329237
+categorical__Discount_Usage_Low,0.03353944051325879
